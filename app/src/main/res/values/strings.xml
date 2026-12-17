@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PowerTouchFreeze</string>
+    <string name="status_disarmed">Status: Disarmed</string>
+    <string name="status_armed">Status: Armed (Listening for Power Button)</string>
+    <string name="status_frozen">Status: Touch Frozen</string>
+    <string name="status_unlocking">Status: Waiting for Unlock</string>
+
+    <string name="how_it_works">1. Grant permissions and tap Arm.
+2. Press the Power button once to freeze all touch input and keep the screen awake.
+3. Press the Power button again to open Face Unlock, Fingerprint, or Password to unfreeze.
+
+Note: Standard non-rooted Android cannot block the hardware power key itself, so the screen may blink off briefly before waking right back up.</string>
+
+    <string name="section_permissions">Permissions</string>
+    <string name="section_controls">Controls</string>
+
+    <string name="perm_overlay_grant">Grant Display Over Other Apps</string>
+    <string name="perm_overlay_granted">Overlay Permission Granted</string>
+    <string name="perm_notif_grant">Grant Notification Permission</string>
+    <string name="perm_notif_granted">Notification Permission Granted</string>
+
+    <string name="btn_arm">Arm Power Button Freeze</string>
+    <string name="btn_disarm">Disarm</string>
+    <string name="btn_locked">Locked (Use Power Button + Biometrics)</string>
+    <string name="btn_freeze_now">Test Freeze Now</string>
+
+    <string name="overlay_frozen_message">Screen Touch Frozen</string>
+    <string name="unlock_prompt_message">Verify to Unfreeze Touch</string>
+    <string name="unlock_hint">Press Power button, then unlock with Face, Fingerprint, or Password.</string>
+
+    <string name="biometric_title">Unfreeze Screen Touch</string>
+    <string name="biometric_subtitle">Use Face Unlock, Fingerprint, or your device PIN/password</string>
+
+    <string name="notif_channel_name">PowerTouchFreeze Protection</string>
+    <string name="notif_channel_desc">Keeps power-button touch freeze active in the background.</string>
+    <string name="notif_status_armed">Armed — press Power button to freeze touch.</string>
+    <string name="notif_status_frozen">Touch frozen — press Power button again to unlock.</string>
+    <string name="notif_status_unlocking">Waiting for biometric/password unlock.</string>
+
+    <string name="toast_need_overlay">Please grant Display Over Other Apps permission first.</string>
+    <string name="toast_unlocked">Screen touch unfrozen.</string>
+    <string name="toast_auth_failed">Authentication failed. Try again.</string>
+    <string name="toast_no_security">No screen lock or biometric is set up on this device. Disarming for safety.</string>
+</resources>
